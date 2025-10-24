@@ -1,0 +1,23 @@
+/* box_movie/style.css */
+/* Minimal customization to override Tailwind defaults if needed */
+
+/* Disable text selection across all elements as a fallback */
+* {
+    -webkit-user-select: none; /* Safari */
+    -ms-user-select: none;     /* IE 10 and IE Edge */
+    user-select: none;         /* Standard syntax */
+}
+
+/* Optional: Define a custom scrollbar for dark theme if supported */
+/*
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+::-webkit-scrollbar-thumb {
+  background: #ef4444;
+  border-radius: 10px;
+}
+*/
